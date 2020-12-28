@@ -1,5 +1,5 @@
-# Running the application
-### Prerequisites
+ 
+# Prerequisites
 
 These are the prerequisites required to run this application.
 
@@ -7,7 +7,7 @@ These are the prerequisites required to run this application.
 - npm
 - mongo-uri
 
-### Installation
+# Installation
 
 1. Clone the Manthan repository form github
 
