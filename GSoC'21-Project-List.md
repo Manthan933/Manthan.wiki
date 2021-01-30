@@ -1,5 +1,3 @@
-# GSoC'21 Project List
-
 Welcome to the projects page. We encourage candidates to come up with their own project idea.
 
 Join our [Slack Channel]( https://join.slack.com/t/manthanorg/shared_invite/zt-lxf54p40-1yafKYq35Zj76ah_MRhnDQ) and stay tuned for updates. 
