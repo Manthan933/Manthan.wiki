@@ -2,6 +2,8 @@ Welcome to the ideas page. We encourage candidates to come up with their own pro
 
 Join our [Slack Channel]( https://join.slack.com/t/manthanorg/shared_invite/zt-lxf54p40-1yafKYq35Zj76ah_MRhnDQ) and stay tuned for updates. 
 
+Use our [Template]( https://docs.google.com/document/d/1sMe207g_8gNYPIF6t3T1h2tcrDCifSD0sizDIpWHN2M/edit?usp=sharing) for the proposal. We recommend the use of google docs for the proposal.
+
 ## Project 1 - Test View + Enhancing User Interface
 
 **Difficulty:** Medium **Priority:** High
