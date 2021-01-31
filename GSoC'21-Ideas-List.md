@@ -26,7 +26,7 @@ Features to be implemented are:
       * Responses for every student.
       * Editable scores.
       * Sort, Pagination and other expected features.
-   * Unit tests and functional tests for node.js### ## 
+   * Unit tests and functional tests for node.js
 
 ### Expected results
    * Enhanced Test Card
