@@ -7,14 +7,23 @@ Join our [Slack Channel]( https://join.slack.com/t/manthanorg/shared_invite/zt-l
 **Difficulty:** Medium **Priority:** High
 
 ### Brief Explanation:  
+We currently do not have much standards or guidelines for the codebase. This project aims to set this right. As part of the project, first you will have to research on good practices and standards which applies to our project. Then you will need to refactor everything to meet the standards.
+
 This project aims to bridge the gap and make the experience more enriching for the user.
 
 Features to be implemented are:
+   * Refactoring of code.
    * Enhanced Test Card with deadlines and start test options.
    * Added Image support to Create Test Form.
-   * Notifications panel 
-   * Test View with form to conduct tests.
-   * Score sheet for respective tests.
+   * Notifications panel.
+   * Test View 
+      * Form to conduct tests.
+      * Save timeline and response of students.
+      * Run tests within the Express and generate scores.
+   * Scores sheet
+      * Responses for ever student.
+      * Editable scores.
+      * Sort, Pagination and other expected features.
 
 ### Expected results
    * Enhanced Test Card
