@@ -24,11 +24,13 @@ Features to be implemented are:
       * Responses for every student.
       * Editable scores.
       * Sort, Pagination and other expected features.
+   * Unit tests and functional tests for node.js### ## 
 
 ### Expected results
    * Enhanced Test Card
    * Test View
    * Score sheet
+   * Unit tests
 
 **Knowledge/Skills Involved:** JavaScript, MERN stack, Testing
 
@@ -46,15 +48,16 @@ Features to be implemented are:
    * Notifications on new test
    * Test card and scores for respective tests
    * Proper architecture (MVVM preferred) 
+   * Must have unit tests and functional tests
 
 ### Expected results
-   * Mobile App for Android and iOS
+   * Mobile App for Android
    * Classrooms - Join, Create, Leave etc.
    * Tests - Information of Grades, Deadlines etc.
 
 **Knowledge/Skills Involved:** JavaScript, Express, App Development
 
-**Mentor:** [Aavishkar Mishra](http://github.com/aavishkarmishra/) [Kartik Papney](https://github.com/kartikpapney)
+**Mentor:** [Aavishkar Mishra](http://github.com/aavishkarmishra/), [Kartik Papney](https://github.com/kartikpapney)
 
 ## Your Idea! 
 
