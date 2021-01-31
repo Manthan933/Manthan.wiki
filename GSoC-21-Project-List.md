@@ -36,6 +36,7 @@ Features to be implemented are:
    * Join, Create and Leave Classroom methods
    * Notifications on new test
    * Test card and scores for respective tests
+   * Proper architecture (MVVM preferred) 
 
 ### Expected results
    * Mobile App for Android ans iOS
@@ -44,7 +45,7 @@ Features to be implemented are:
 
 **Knowledge/Skills Involved:** JavaScript, Express, App Development
 
-**Mentor:** [Aavishkar Mishra](http://github.com/aavishkarmishra/)
+**Mentor:** [Aavishkar Mishra](http://github.com/aavishkarmishra/) [Kartik Papney](https://github.com/kartikpapney)
 
 ## Your Idea! 
 
