@@ -2,17 +2,24 @@ Welcome to the projects page. We encourage candidates to come up with their own 
 
 Join our [Slack Channel]( https://join.slack.com/t/manthanorg/shared_invite/zt-lxf54p40-1yafKYq35Zj76ah_MRhnDQ) and stay tuned for updates. 
 
-## Project 1 - Testbench + Timing Diagrams
+## Project 1 - Test View + Enhancing User Interface
 
 **Difficulty:** Medium **Priority:** High
 
 ### Brief Explanation:  
+This project aims to bridge the gap and make the experience more enriching for the user.
 
 Features to be implemented are:
-*
+   * Enhanced Test Card with deadlines and start test options.
+   * Added Image support to Create Test Form.
+   * Notifications panel 
+   * Test View with form to conduct tests.
+   * Score sheet for respective tests.
 
 ### Expected results
-*
+   * Enhanced Test Card
+   * Test View
+   * Score sheet
 
 **Knowledge/Skills Involved:** JavaScript, MERN stack, Testing
 
@@ -23,13 +30,17 @@ Features to be implemented are:
 **Difficulty:** Medium **Priority:** Medium
 
 ### Brief Explanation: 
+There has been a lot of demand for a mobile app. A lot of our users are students and they would like to see the status of their assignments and tests from their phone. Note that the app will not be used for conducting the tests itself.
 
 Features to be implemented are:
-* 
+   * Join, Create and Leave Classroom methods
+   * Notifications on new test
+   * Test card and scores for respective tests
 
 ### Expected results
    * Mobile App for Android ans iOS
-   * 
+   * Classrooms - Join, Create, Leave etc.
+   * Tests - Information of Grades, Deadlines etc.
 
 **Knowledge/Skills Involved:** JavaScript, Express, App Development
 
