@@ -9,7 +9,7 @@ Join our [Slack Channel]( https://join.slack.com/t/manthanorg/shared_invite/zt-l
 ### Brief Explanation:  
 We currently do not have much standards or guidelines for the codebase. This project aims to set this right. As part of the project, first you will have to research on good practices and standards which applies to our project. Then you will need to refactor everything to meet the standards.
 
-This project aims to bridge the gap and make the experience more enriching for the user.
+Currently the interface lacks many common features found in other online exam portals and this project aims to bridge the gap and make the experience more enriching for the user.
 
 Features to be implemented are:
    * Refactoring of code.
@@ -21,7 +21,7 @@ Features to be implemented are:
       * Save timeline and response of students.
       * Run tests within the Express and generate scores.
    * Scores sheet
-      * Responses for ever student.
+      * Responses for every student.
       * Editable scores.
       * Sort, Pagination and other expected features.
 
@@ -48,7 +48,7 @@ Features to be implemented are:
    * Proper architecture (MVVM preferred) 
 
 ### Expected results
-   * Mobile App for Android ans iOS
+   * Mobile App for Android and iOS
    * Classrooms - Join, Create, Leave etc.
    * Tests - Information of Grades, Deadlines etc.
 
