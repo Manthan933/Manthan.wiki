@@ -9,7 +9,7 @@ Use our [Template]( https://docs.google.com/document/d/1sMe207g_8gNYPIF6t3T1h2tc
 **Difficulty:** Medium **Priority:** High
 
 ### Brief Explanation:  
-This project aims to apply good practices and standards o our code base. As part of the project, first you will have to research on good practices and standards which applies to our project. Then you will need to refactor everything to meet the standards.
+This project aims to apply good practices and standards on our code base. As part of the project, first you will have to research on good practices and standards which applies to our project. Then you will need to refactor everything to meet the standards.
 
 An issue which is hindering the development process is that we do not have a way to test our code because of the way it has been designed. Ideas and solutions on this will be extremely helpful.
 
