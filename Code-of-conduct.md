@@ -55,7 +55,7 @@ further defined and clarified by project maintainers.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported by contacting the project admin at [aavishkarmishra@gmail.com](mailto:aavishkarmishra@gmail.com). All
+reported by contacting the project admin at [aavishkarmishra@gmail.com](mailto:aavishkarmishra@gmail.com) or [support@manthan-app.org](mailto:support@manthan-app.org). All
 complaints will be reviewed and investigated and will result in a response that
 is deemed necessary and appropriate to the circumstances. The project team is
 obligated to maintain confidentiality with regard to the reporter of an incident.
