@@ -19,8 +19,7 @@ An issue which is hindering the development process is that we do not have a way
 
 **Knowledge/Skills Involved**: Software Design, Javascript
 
-**Mentor:** [Aavishkar Mishra](http://github.com/aavishkarmishra/), [Adittya Dey](https://github.com/adiXcodr)
-
+**Mentor:** [Aavishkar Mishra](http://github.com/aavishkarmishra/), [Vidisha Kayal](https://github.com/Vidisha-kayal)
 ## Project 2 - Test View Implementation
 **Difficulty:** Medium **Priority:** High
 
@@ -47,7 +46,7 @@ Features to be implemented are:
 
 **Knowledge/Skills Involved:** JavaScript, MERN stack
 
-**Mentor:** [Aavishkar Mishra](http://github.com/aavishkarmishra/), [Adittya Dey](https://github.com/adiXcodr)
+**Mentor:** [Aavishkar Mishra](http://github.com/aavishkarmishra/), [Vidisha Kayal](https://github.com/Vidisha-kayal)
 
 ## Project 3 - Enhancing User Interface
 
@@ -65,7 +64,7 @@ This project aims to implement common features to improve the user interface. As
 
 **Knowledge/Skills Involved:** UX Design, HTML5, CSS, JQuery, Javascript
 
-**Mentor:** [Aavishkar Mishra](http://github.com/aavishkarmishra/), [Adittya Dey](https://github.com/adiXcodr)
+**Mentor:** [Aavishkar Mishra](http://github.com/aavishkarmishra/), [Vidisha Kayal](https://github.com/Vidisha-kayal)
 
 ## Project 4 - Mobile App
 
