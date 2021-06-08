@@ -1,22 +1,19 @@
 # Manthan
- Root folder containing all the files.
+ Root folder containing all the files. 
+> **server.js** : Entry point for server app.  
+> **config** : Express app for server site(backend).  
+> **middleware** : Express app for server site(backend).  
+> **models** : contains mongoose schemas.  
+> **routes/api** : contains all the express routes and APIs  
 > **client** : React app for client site(frontend).
->> **node_modules** : contains required modules.  
 >> **public** : contains index.html and other static files.  
 >> **src** : contains source files for react app.  
->>> **actions** : contains all the actions using get/post request in api section.  
->>> **api** : contains get/post request to all required apis.  
->>> **assets** : contains static files as css, images, jss.  
->>> **components** : contains definitions of various components and forms.  
->>> **constants** : contains all the required constants.  
->>> **views** : contains app.js and all views (as main, classroom).  
-
-> **server** : Express app for server site(backend).
->> **node_modules** : contains required modules.  
->> **controllers** : contains all controller function.  
->> **models** : contains mongoose schemas.  
->> **routes** : contains all the express routes.    
-
+>>> **actions** : contains all the required redux actions.  
+>>> **img** : contains all the images required.  
+>>> **reducers** : contains all the required reducers.  
+>>> **utils** : contains all the utility functions.   
+>>> **components** : contains all the components.  
+>>>> **auth** : 
 ## Development Practices
 
 Whenever working on a new feature/hotfix/refactor, the first step is to make sure a corresponding issue exists. We then take this issue number and affix it to the branch name which we will use for development.
