@@ -1,19 +1,26 @@
 # Manthan
  Root folder containing all the files. 
 > **server.js** : Entry point for server app.  
-> **config** : Express app for server site(backend).  
-> **middleware** : Express app for server site(backend).  
-> **models** : contains mongoose schemas.  
-> **routes/api** : contains all the express routes and APIs  
+> **config** : Database configurations.  
+> **middleware** : Contains required middlewares .  
+> **models** : Contains mongoose schemas.  
+> **routes/api** : Contains all the express routes and APIs  
 > **client** : React app for client site(frontend).
->> **public** : contains index.html and other static files.  
->> **src** : contains source files for react app.  
->>> **actions** : contains all the required redux actions.  
->>> **img** : contains all the images required.  
->>> **reducers** : contains all the required reducers.  
->>> **utils** : contains all the utility functions.   
->>> **components** : contains all the components.  
->>>> **auth** : 
+>> **public** : Contains index.html and other static files.  
+>> **src** : Contains source files for react app.  
+>>> **actions** : Contains all the required redux actions.  
+>>> **img** : Contains all the images required.  
+>>> **reducers** : Contains all the required reducers.  
+>>> **utils** : Contains all the utility functions.   
+>>> **components** : Contains all the components.  
+>>>> **auth** : Contains Login and Register views.  
+>>>> **classroom** : Contains classroom view and required files.  
+>>>> **dashboard** : Contains dashboard view and required files.  
+>>>> **layout** : Contains global components (as Navbar,Not Found etc ).  
+>>>> **routes** : Routes for react app.  
+>>>> **scores** : Contains Scores view and required files.  
+>>>> **tests** : Contains Tests view and required files.
+ 
 ## Development Practices
 
 Whenever working on a new feature/hotfix/refactor, the first step is to make sure a corresponding issue exists. We then take this issue number and affix it to the branch name which we will use for development.
